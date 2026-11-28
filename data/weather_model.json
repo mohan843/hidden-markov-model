@@ -1,0 +1,7 @@
+{
+  "states": ["sunny", "rainy"],
+  "observations": ["walk", "shop", "clean"],
+  "initial": [0.6, 0.4],
+  "transition": [[0.7, 0.3], [0.4, 0.6]],
+  "emission": [[0.6, 0.3, 0.1], [0.1, 0.4, 0.5]]
+}
